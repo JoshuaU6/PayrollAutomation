@@ -4,3 +4,48 @@ dist
 server/public
 vite.config.ts.*
 *.tar.gz
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.envrc
+.direnv
+
+# Xero tokens / secrets
+.xero-tokens.json
+
+# Next.js build output
+.next
+.local
+out
+.vercel
+
+# Caches
+.turbo
+.cache
+.eslintcache
+.parcel-cache
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Package managers
+.pnpm-store
+.npm
+.yarn/install-state.gz
+
+# Coverage
+coverage
+.nyc_output
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
